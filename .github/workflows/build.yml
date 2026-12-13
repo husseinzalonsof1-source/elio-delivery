@@ -23,9 +23,7 @@ jobs:
 
       - name: Create Gradle Wrapper if missing
         run: |
-          if [ ! -f ./gradlew ]; then
-            gradle wrapper --gradle-version 8.7
-          fi
+          gradle wrapper --gradle-version 8.9
           chmod +x gradlew
 
       - name: Build Debug APK
